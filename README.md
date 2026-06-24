@@ -1,1 +1,7 @@
-"# small01" 
+echo "# small01" >> README.md
+git add README.md
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/weiruchenmike/small01.git
+git push -u origin main
